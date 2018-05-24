@@ -1,0 +1,19 @@
+# HH 327-18 LONGCHENG INTERNATIONAL TRADE AND COMMERCE (PVT) LTD t/a LONGCHENG PLAZA versus V’S CRAFT BAKERY (PVT) LTD and ZANE VALI
+
+- Court: High Court of Zimbabwe
+- Judgment: HH 327-18
+- Handed down: 2018-05-24
+- Source: https://www.veritaszim.net/node/2930 (HH 327-18.docx)
+
+LONGCHENG INTERNATIONAL TRADE AND COMMERCE (PVT) LTD t/a LONGCHENG PLAZA versus V'S CRAFT BAKERY (PVT) LTD and
+ZANE VALI
+HIGH COURT OF ZIMBABWE ZHOU J HARARE, 24 May 2018 Opposed Matter W. Jiti, for the applicant T.G . Manhombo, for the respondent ZHOU J: This is an application for the rescission of judgment which was granted in default of the applicant on 10 October 2017. The applicant's representative and its legal practitioner failed to attend the pre-trial conference on that day hence default judgment was entered against it.
+In considering whether there is good and sufficient cause for the default judgment to be set aside the court takes into account the reasonableness of the explanation for the default, the bona fides of the application to rescind and the prospects of success in the main matter. The applicant 's explanation for its default is that its representative who is the deponent to the founding affidavit was indisposed by illness. A letter from the clinic at which he was attended is filed of record. In the face of that document it is not possible for this court to reject the applicant's explanation for the default.
+On the merits, the dispute arises out of a lease agreement. The applicant is claiming payment of amounts allegedly owed in respect of unpaid rent. The respondents do not dispute that he indeed occupied the applicant's premises. Instead, they suggest that the lease agreement was invalid. That is a matter that should be dealt with at the trial. For the purposes of this application it is sufficient for me to find that the applicant has a case which has prospects of success. The respondents do not suggest that they paid all the rent due for their occupation of the applicant's premises. The issue of how much is outstanding is for the court to determine at the trial.
+I also find that the application is being made in good faith. This is a matter in which the applicant consistently prosecuted its claim against the respondent up to the pre-trial conference stage. There is nothing to suggest that that claim is unfounded to the extent that the default at the pre-trial conference would be interpreted as a lack of interest in the prosecution of the claim.
+For the above reasons, the court finds that the applicant has shown good and sufficient cause for the default judgment to be set aside.
+As regards, the costs of this application, ordinarily the costs would be in the cause. However, there is an unacceptable measure of tardiness which has been exhibited by the applicant and its legal practitioners in the presentation of the application. Firstly, the court application is not even in the proper form 29. Secondly, there is no draft order in the record. None appears to have been filed. While I am prepared to condone such tardiness, the applicant must be penalized for it, so that in future litigants who institute proceedings pay attention to their papers. The applicant must be penalized by an order of costs in this matter. In making this order of costs, l have also considered the other evidence of the conduct of the applicant on the prosecution of its claim which is that the default which gave rise to the default judgment in casu, was not the applicant's first default.
+In the result, it is ordered that:
+1. The judgment in case no. HC 10657/16 which was granted in default of the applicant is hereby set aside.
+2. The applicant is to pay the respondents' costs in this application.
+Musendekwa-Mtisi, applicant's legal practitioner Messrs Tamuka Moyo Attorneys, 1st & 2nd respondent's legal practitioners
