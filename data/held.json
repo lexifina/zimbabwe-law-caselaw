@@ -5,7 +5,9 @@
   "constitutional-court:5680": "scan without a text layer (no OCR)",
   "constitutional-court:4582": "scan without a text layer (no OCR)",
   "constitutional-court:3111": "no hand-down date on the first page",
-  "constitutional-court:1398": "no hand-down date on the first page"
+  "constitutional-court:1398": "no hand-down date on the first page",
+  "constitutional-court:3090": "scan without a text layer (no OCR)",
+  "constitutional-court:1424": "no hand-down date on the first page"
  },
  "excluded": {
   "constitutional-court:7226": "no judgment heading: Valentine Maponga and Ors VS the Minister of Justice, Legal and Parliamentary Af",
@@ -18,6 +20,16 @@
   "constitutional-court:2447": "no judgment heading: CCZ 2018-01 Timothy Sango B. Edward Dumbura v the Board of Trustees of the Angli",
   "constitutional-court:1745": "protected (family, children or sexual offences)",
   "constitutional-court:1750": "no judgment heading: CCZ 2016-03 Margaret Zinyemba vs The Minister of Lands etc & Anor",
-  "constitutional-court:1413": "no judgment heading: CCZ 2014-03 ZIMBABWE ELECTORAL COMMISSION + 1 vs THE COMMISSIONER GENERAL ZIMBAB"
+  "constitutional-court:1413": "no judgment heading: CCZ 2014-03 ZIMBABWE ELECTORAL COMMISSION + 1 vs THE COMMISSIONER GENERAL ZIMBAB",
+  "constitutional-court:3071": "not a judgment: CCZ 2018-42 Chamisa v Mnangagwa & Others - Challenge to 2018 Presidential Electi",
+  "constitutional-court:2449": "protected (family, children or sexual offences)",
+  "constitutional-court:1753": "protected (family, children or sexual offences)",
+  "constitutional-court:1562": "not a judgment: CCZ 2015-50 Respondents' Heads of Arguments in Ndlovu & Another v Minister of Ju",
+  "constitutional-court:1588": "protected (family, children or sexual offences)",
+  "constitutional-court:1559": "protected (family, children or sexual offences)",
+  "constitutional-court:1587": "protected (family, children or sexual offences)",
+  "constitutional-court:1425": "no judgment heading: CCZ 2013-35 Tsvangirai & 3 Ors v The President of the Republic of Zimbabwe & 5 O",
+  "constitutional-court:1423": "no judgment heading: CCZ 2013-115 Election Resource Centre & 3 Ors v Prosecutor General N.O. & 2 Ors ",
+  "constitutional-court:1636": "protected (family, children or sexual offences)"
  }
 }
