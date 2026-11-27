@@ -33,7 +33,8 @@
   "high-court:2546": "no hand-down date on the first page",
   "high-court:1218": "scan without a text layer (no OCR)",
   "high-court:2507": "no hand-down date on the first page",
-  "labour-court:1076": "no hand-down date on the first page"
+  "labour-court:1076": "no hand-down date on the first page",
+  "electoral-court:1085": "no hand-down date on the first page"
  },
  "excluded": {
   "constitutional-court:7226": "no judgment heading: Valentine Maponga and Ors VS the Minister of Justice, Legal and Parliamentary Af",
@@ -510,6 +511,15 @@
   "high-court:2489": "not a judgment: ARTUZ v ZANU PF - Applicants Heads of Argument",
   "high-court:2505": "not a judgment: ARTUZ v ZANU PF - Appellant's Heads of Argument",
   "high-court:2475": "not a judgment: ARTUZ & Another V ZANU-PF & Another Urgent Chamber Application for an Interim In",
-  "high-court:2486": "not a judgment: Application for Leave to Execute Pending Appeal - ARTUZ v ZANU PF"
+  "high-court:2486": "not a judgment: Application for Leave to Execute Pending Appeal - ARTUZ v ZANU PF",
+  "electoral-court:1023": "not a judgment: Chebundo Election Petition - Judgment of 24 April 2014 - Petition dismissed",
+  "electoral-court:1020": "not a judgment: Chebundo Election Petition - Order of 2 Dec 2013 - Nullification of Election",
+  "electoral-court:1022": "not a judgment: Chebundo Election Petition - Order of 5 Dec 2013 - Stay of Previous Order",
+  "electoral-court:3051": "no judgment heading: ECH 8-13 SILAS GWESHE v BIGGIE J. MATIZA",
+  "electoral-court:3052": "protected (family, children or sexual offences)",
+  "electoral-court:6486": "no judgment heading: Elisabeth Valerio v Presiding Officer of the Nomination Court and Ors Judgment",
+  "electoral-court:6485": "not a judgment: Linda T Masarira v Presiding Officer of the Nomination Court and Ors: Appellant'",
+  "electoral-court:1024": "protected (family, children or sexual offences)",
+  "electoral-court:1026": "protected (family, children or sexual offences)"
  }
 }
