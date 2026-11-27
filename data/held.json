@@ -1,0 +1,23 @@
+{
+ "held": {
+  "constitutional-court:8124": "scan without a text layer (no OCR)",
+  "constitutional-court:6627": "scan without a text layer (no OCR)",
+  "constitutional-court:5680": "scan without a text layer (no OCR)",
+  "constitutional-court:4582": "scan without a text layer (no OCR)",
+  "constitutional-court:3111": "no hand-down date on the first page",
+  "constitutional-court:1398": "no hand-down date on the first page"
+ },
+ "excluded": {
+  "constitutional-court:7226": "no judgment heading: Valentine Maponga and Ors VS the Minister of Justice, Legal and Parliamentary Af",
+  "constitutional-court:6215": "not a judgment: MWONZORA Chamber Application for Leave for Direct Access to the Constitutional C",
+  "constitutional-court:6507": "not a judgment: CCZ 35-23 Saviour Kasukuwere v Lovedale Mangwana and Ors Application for Direct ",
+  "constitutional-court:6505": "not a judgment: CCZ 34-23 Jim Kunaka v Lovedale Mangwana & Ors Court Application for Direct Acce",
+  "constitutional-court:3776": "not a judgment: CCZ 2019-21 Nelson Chamisa and 24 Ors v Emmerson Mnangagwa - Election Petition",
+  "constitutional-court:3506": "protected (family, children or sexual offences)",
+  "constitutional-court:3091": "protected (family, children or sexual offences)",
+  "constitutional-court:2447": "no judgment heading: CCZ 2018-01 Timothy Sango B. Edward Dumbura v the Board of Trustees of the Angli",
+  "constitutional-court:1745": "protected (family, children or sexual offences)",
+  "constitutional-court:1750": "no judgment heading: CCZ 2016-03 Margaret Zinyemba vs The Minister of Lands etc & Anor",
+  "constitutional-court:1413": "no judgment heading: CCZ 2014-03 ZIMBABWE ELECTORAL COMMISSION + 1 vs THE COMMISSIONER GENERAL ZIMBAB"
+ }
+}
