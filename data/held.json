@@ -7,7 +7,10 @@
   "constitutional-court:3111": "no hand-down date on the first page",
   "constitutional-court:1398": "no hand-down date on the first page",
   "constitutional-court:3090": "scan without a text layer (no OCR)",
-  "constitutional-court:1424": "no hand-down date on the first page"
+  "constitutional-court:1424": "no hand-down date on the first page",
+  "constitutional-court:1418": "no hand-down date on the first page",
+  "constitutional-court:1125": "no hand-down date on the first page",
+  "constitutional-court:1124": "scan without a text layer (no OCR)"
  },
  "excluded": {
   "constitutional-court:7226": "no judgment heading: Valentine Maponga and Ors VS the Minister of Justice, Legal and Parliamentary Af",
@@ -30,6 +33,26 @@
   "constitutional-court:1587": "protected (family, children or sexual offences)",
   "constitutional-court:1425": "no judgment heading: CCZ 2013-35 Tsvangirai & 3 Ors v The President of the Republic of Zimbabwe & 5 O",
   "constitutional-court:1423": "no judgment heading: CCZ 2013-115 Election Resource Centre & 3 Ors v Prosecutor General N.O. & 2 Ors ",
-  "constitutional-court:1636": "protected (family, children or sexual offences)"
+  "constitutional-court:1636": "protected (family, children or sexual offences)",
+  "constitutional-court:1410": "protected (family, children or sexual offences)",
+  "constitutional-court:1408": "no judgment heading: CCZ 2015-07 KONSON vs THE STATE",
+  "constitutional-court:1407": "no judgment heading: CCZ 2015-06 CHIHAVA & 2 OTHERS v THE PROVINCIAL MAGISTRATE FRANCIS MAPFUMO N.O &",
+  "constitutional-court:1406": "no judgment heading: CCZ 2015-05 TOUR OPERATORS BUSINESS ASSOCIATION OF ZIM v MOTOR INSURANCE POOL & ",
+  "constitutional-court:1405": "protected (family, children or sexual offences)",
+  "constitutional-court:1402": "protected (family, children or sexual offences)",
+  "constitutional-court:1189": "not a judgment: CCZ 2014-79 Mudzuru & Another v Minister of Justice & 2 Ors - Respondents' Oppos",
+  "constitutional-court:1188": "not a judgment: CCZ 2014-79 Mudzuru & Another v Minister of Justice & 2 Ors - Court Application",
+  "constitutional-court:1190": "not a judgment: CCZ 2014-79 Mudzuru & Another v Minister of Justice & 2 Ors - Applicants' Heads ",
+  "constitutional-court:1417": "protected (family, children or sexual offences)",
+  "constitutional-court:1415": "protected (family, children or sexual offences)",
+  "constitutional-court:1414": "protected (family, children or sexual offences)",
+  "constitutional-court:1412": "protected (family, children or sexual offences)",
+  "constitutional-court:1411": "protected (family, children or sexual offences)",
+  "supreme-court:6498": "not a judgment: SC 387-23 Saviour Kasukuwere V Lovedale Mangwana and Ors Appellant's Heads of Ar",
+  "supreme-court:3096": "protected (family, children or sexual offences)",
+  "supreme-court:2536": "protected (family, children or sexual offences)",
+  "supreme-court:1476": "protected (family, children or sexual offences)",
+  "supreme-court:997": "protected (family, children or sexual offences)",
+  "supreme-court:951": "no judgment heading: SC 19-13 - PORTLAND HOLDINGS LTD v MINISTER OF SPECIAL AFFAIRS IN THE PRESIDENT'"
  }
 }
