@@ -10,7 +10,8 @@
   "constitutional-court:1424": "no hand-down date on the first page",
   "constitutional-court:1418": "no hand-down date on the first page",
   "constitutional-court:1125": "no hand-down date on the first page",
-  "constitutional-court:1124": "scan without a text layer (no OCR)"
+  "constitutional-court:1124": "scan without a text layer (no OCR)",
+  "supreme-court:6499": "scan without a text layer (no OCR)"
  },
  "excluded": {
   "constitutional-court:7226": "no judgment heading: Valentine Maponga and Ors VS the Minister of Justice, Legal and Parliamentary Af",
@@ -53,6 +54,29 @@
   "supreme-court:2536": "protected (family, children or sexual offences)",
   "supreme-court:1476": "protected (family, children or sexual offences)",
   "supreme-court:997": "protected (family, children or sexual offences)",
-  "supreme-court:951": "no judgment heading: SC 19-13 - PORTLAND HOLDINGS LTD v MINISTER OF SPECIAL AFFAIRS IN THE PRESIDENT'"
+  "supreme-court:951": "no judgment heading: SC 19-13 - PORTLAND HOLDINGS LTD v MINISTER OF SPECIAL AFFAIRS IN THE PRESIDENT'",
+  "supreme-court:6497": "not a judgment: SC 387-23 Saviour Kasukuwere V Lovedale Mangwana and Ors 1st Respondent's Heads ",
+  "supreme-court:3102": "not a judgment: SC 52-18 INNSCOR AFRICA LIMITED and Anor v COMPETITION AND TARIFF COMMISSION",
+  "supreme-court:3101": "protected (family, children or sexual offences)",
+  "supreme-court:3100": "protected (family, children or sexual offences)",
+  "supreme-court:3099": "protected (family, children or sexual offences)",
+  "supreme-court:3098": "protected (family, children or sexual offences)",
+  "supreme-court:3097": "protected (family, children or sexual offences)",
+  "supreme-court:2528": "protected (family, children or sexual offences)",
+  "supreme-court:2520": "no judgment heading: SC 09-18 WEBSTER MBANGANI judgment",
+  "supreme-court:2519": "protected (family, children or sexual offences)",
+  "supreme-court:2517": "protected (family, children or sexual offences)",
+  "supreme-court:1500": "protected (family, children or sexual offences)",
+  "supreme-court:1498": "protected (family, children or sexual offences)",
+  "supreme-court:1496": "no judgment heading: SC 24-15 - THE TRUSTEES OF THE LEONARD CHESHIRE HOMES ZIMBABWE CENTRAL TRUST v C",
+  "supreme-court:1494": "protected (family, children or sexual offences)",
+  "supreme-court:1493": "protected (family, children or sexual offences)",
+  "supreme-court:1492": "protected (family, children or sexual offences)",
+  "supreme-court:1490": "protected (family, children or sexual offences)",
+  "supreme-court:1489": "protected (family, children or sexual offences)",
+  "supreme-court:1488": "protected (family, children or sexual offences)",
+  "supreme-court:1487": "no judgment heading: SC 14-15 - NATIONAL AIR WORKERS UNION and AIR TRANSPORT UNION v AIR ZIM HOLDINGS",
+  "supreme-court:1867": "protected (family, children or sexual offences)",
+  "supreme-court:2485": "not a judgment: Notice of Appeal - ZANU PF v ARTUZ"
  }
 }
